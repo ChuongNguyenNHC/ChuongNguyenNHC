@@ -1,25 +1,29 @@
 # Hi, I'm Nguyễn Hoàng Chương
 
-### Software Engineering Student | Backend Development
+**Software Engineering Student | Backend Development**
 
-Information Technology student at **Ho Chi Minh City University of Education**, expected to graduate in 2027.
+Information Technology Student at **Ho Chi Minh City University of Education**, Class of 2027.
 
-Interested in building practical software applications and exploring how different technologies work together. Currently focusing on **Backend Development with Java and Spring Boot**, with additional interests in database design, system architecture, application security, AI-powered applications, and robotics.
+Interested in Backend Development, particularly Java and Spring Boot, with a passion for building practical software applications.
 
----
 
-### Education
+
+## About Me
+
+- Focused on **Backend Development with Java and Spring Boot**.
+- Interested in database design, system architecture, and application security.
+- Hands-on experience building REST APIs, microservices, and AI-integrated applications.
+- Experience with AI model training and computer vision using **PyTorch and OpenCV**.
+- Enjoy learning through hands-on projects and collaborating with others.
+
+## Education
 
 **Ho Chi Minh City University of Education**
 
 - Major: Information Technology
 - Expected Graduation: 2027
 
----
-
-### Tech Stack
-
-### Technologies & Tools
+## Tech Stack
 
 <table border="1" cellpadding="10" cellspacing="0" width="100%">
   <thead>
@@ -56,11 +60,9 @@ Interested in building practical software applications and exploring how differe
   </tbody>
 </table>
 
----
 
-### Featured Projects
 
----
+## Featured Projects
 
 ### [EmotionAI Studio – Facial Emotion Recognition](https://github.com/ChuongNguyenNHC/Emotion_Regco)
 
@@ -115,9 +117,9 @@ An educational platform for programming and high-school subjects, featuring AI-g
 
 **Tech Stack:** React, JavaScript, Vite, Bootstrap, Redis, Cloudinary
 
----
 
-### Currently Learning & Exploring
+
+## Currently Learning & Exploring
 
 - Java & Spring Boot
 - Backend System Design
@@ -126,9 +128,9 @@ An educational platform for programming and high-school subjects, featuring AI-g
 - Robotics and Embedded Systems
 - AI Integration in Software Applications
 
----
 
-### Connect with Me
+
+## Connect with Me
 
 <p align="left">
   <a href="mailto:nguyenhoangchuong5541@gmail.com">
@@ -139,6 +141,5 @@ An educational platform for programming and high-school subjects, featuring AI-g
   </a>
 </p>
 
----
 
 *Always learning, building, and improving.*
