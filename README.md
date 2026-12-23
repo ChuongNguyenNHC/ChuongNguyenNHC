@@ -1,60 +1,79 @@
-# Hi, I'm Nguyễn Hoàng Chương 👋
+# Hi, I'm Nguyễn Hoàng Chương
 
 ### Software Engineering Student | Backend Development
 
-I'm an Information Technology student at **Ho Chi Minh City University of Education**, interested in building practical software applications and exploring how different technologies work together.
+Information Technology student at **Ho Chi Minh City University of Education**, expected to graduate in 2027.
 
-My current focus is **Backend Development with Java and Spring Boot**, with interests in database design, system architecture, application security, AI-powered applications, and robotics.
-
-I enjoy learning through hands-on projects, collaborating with others, and continuously improving my engineering skills.
+Interested in building practical software applications and exploring how different technologies work together. Currently focusing on **Backend Development with Java and Spring Boot**, with additional interests in database design, system architecture, application security, AI-powered applications, and robotics.
 
 ---
 
 ### Education
 
 **Ho Chi Minh City University of Education**
+
 - Major: Information Technology
 - Expected Graduation: 2027
 
 ---
 
+### Tech Stack
+
 ### Technologies & Tools
 
-**Backend**
-- Java
-- Spring Boot
-- Python
-- FastAPI
-- REST API Development
-
-**Frontend**
-- React
-- TypeScript
-- Tailwind CSS
-
-**Database**
-- MongoDB
-- PostgreSQL
-
-**Tools & DevOps**
-- Git & GitHub
-- Maven
-- Docker
-- Postman
+<table border="1" cellpadding="10" cellspacing="0" width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="28%">Area</th>
+      <th align="left">Tools & Technologies</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr bgcolor="#161b22">
+      <td><strong>Languages</strong></td>
+      <td>Java, Python, C#, JavaScript, TypeScript, SQL</td>
+    </tr>
+    <tr>
+      <td><strong>Backend & Web</strong></td>
+      <td>Spring Boot, FastAPI, React, Node.js, Razor, Tailwind CSS, Bootstrap</td>
+    </tr>
+    <tr bgcolor="#161b22">
+      <td><strong>Database & Caching</strong></td>
+      <td>PostgreSQL, MongoDB, Redis</td>
+    </tr>
+    <tr>
+      <td><strong>AI & Computer Vision</strong></td>
+      <td>PyTorch, OpenCV</td>
+    </tr>
+    <tr bgcolor="#161b22">
+      <td><strong>Server & DevOps</strong></td>
+      <td>Docker, Maven, Git, GitHub, Postman</td>
+    </tr>
+    <tr>
+      <td><strong>Also Worked With</strong></td>
+      <td>Microservices, SignalR, ASP.NET Core</td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
 ### Featured Projects
 
+---
+
 ### [EmotionAI Studio – Facial Emotion Recognition](https://github.com/ChuongNguyenNHC/Emotion_Regco)
+
 A facial emotion recognition application that analyzes emotions from images and videos using an AI model.
 
 **My Contributions**
 - Collected and prepared datasets for model training.
-- Trained the facial emotion recognition model.
-- Implemented video processing to analyze emotions frame by frame.
+- Trained the facial emotion recognition model using PyTorch.
+- Implemented video processing with OpenCV to analyze emotions frame by frame.
 
-**Tech Stack:** React, Tailwind CSS, Java 21, Spring Boot, Python, FastAPI, MongoDB
+**Tech Stack:** React, Tailwind CSS, Java 21, Spring Boot, Python, FastAPI, PyTorch, OpenCV, MongoDB
+
+---
 
 ### Serious – E-commerce Web Application
 
@@ -69,6 +88,8 @@ An online clothing shopping platform built with a microservices architecture, fe
 
 **Repositories:** [Backend](https://github.com/khangdepzaivodich/serious) | [Frontend](https://github.com/khangdepzaivodich/blazor_frontend)
 
+---
+
 ### Melono – Music Streaming Platform
 
 A music streaming web application inspired by Spotify, supporting locally uploaded music and music from external APIs.
@@ -81,19 +102,18 @@ A music streaming web application inspired by Spotify, supporting locally upload
 
 **Repositories:** [Backend](https://github.com/ChuongNguyenNHC/Melono_BE) | [Frontend](https://github.com/ChuongNguyenNHC/Melono_FE)
 
+---
+
 ### [AcaSparkX – AI-powered Learning Platform](https://github.com/ChuongNguyenNHC/AcaSparkX)
 
 An educational platform for programming and high-school subjects, featuring AI-generated learning questions and an AI chatbot.
 
 **My Contributions**
-
 - Developed the homepage and lesson video viewing page.
-
 - Integrated an AI chatbot for learning-related questions.
-
 - Designed the database.
 
-**Tech Stack:** React, JavaScript, Vite, Bootstrap, PHP, Laravel, Redis, Cloudinary
+**Tech Stack:** React, JavaScript, Vite, Bootstrap, Redis, Cloudinary
 
 ---
 
@@ -108,9 +128,16 @@ An educational platform for programming and high-school subjects, featuring AI-g
 
 ---
 
-## Connect with Me
+### Connect with Me
 
-- **GitHub:** [@ChuongNguyenNHC](https://github.com/ChuongNguyenNHC)
+<p align="left">
+  <a href="mailto:nguyenhoangchuong5541@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://github.com/ChuongNguyenNHC">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
 ---
 
