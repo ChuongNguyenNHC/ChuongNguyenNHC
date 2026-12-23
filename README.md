@@ -46,41 +46,54 @@ I enjoy learning through hands-on projects, collaborating with others, and conti
 
 ### Featured Projects
 
-#### [EmotionAI Studio – Emotion Recognition](https://github.com/ChuongNguyenNHC/Emotion_Regco)
+### [EmotionAI Studio – Facial Emotion Recognition](https://github.com/ChuongNguyenNHC/Emotion_Regco)
+A facial emotion recognition application that analyzes emotions from images and videos using an AI model.
 
-A facial emotion recognition application built with a multi-service architecture.
+**My Contributions**
+- Collected and prepared datasets for model training.
+- Trained the facial emotion recognition model.
+- Implemented video processing to analyze emotions frame by frame.
 
-- Contributed to both backend and frontend development.
-- Worked with Java Spring Boot and Python FastAPI services.
-- Integrated an AI microservice for facial emotion prediction.
-- Used MongoDB for data storage.
+**Tech Stack:** React, Tailwind CSS, Java 21, Spring Boot, Python, FastAPI, MongoDB
 
-**Tech:** Java, Spring Boot, Python, FastAPI, React, Tailwind CSS, MongoDB
+### Serious – E-commerce Web Application
 
-#### [Melono](https://github.com/ChuongNguyenNHC/Melono_BE) — [Backend](https://github.com/ChuongNguyenNHC/Melono_BE) | [Frontend](https://github.com/ChuongNguyenNHC/Melono_FE)
+An online clothing shopping platform built with a microservices architecture, featuring real-time chat functionality.
 
-A collaborative web application project.
+**My Contributions**
+- Developed the UI and backend for `BasketService` and `ChatService`.
+- Integrated SignalR for real-time communication.
+- Worked with Redis and Docker.
 
-- Contributed to both backend and frontend development.
-- Worked with Java and Spring Boot on the backend.
+**Tech Stack:** C#, Razor, Tailwind CSS, Microservices, SignalR, Redis, Docker
 
-**Tech:** Java 17, Spring Boot, MongoDB
+**Repositories:** [Backend](https://github.com/khangdepzaivodich/serious) | [Frontend](https://github.com/khangdepzaivodich/blazor_frontend)
 
-#### [AcaSparkX](https://github.com/ChuongNguyenNHC/AcaSparkX)
+### Melono – Music Streaming Platform
 
-A collaborative software development project.
+A music streaming web application inspired by Spotify, supporting locally uploaded music and music from external APIs.
 
-- Participated in the development of the application.
-- Gained experience working with a modern React-based frontend.
+**My Contributions**
+- Developed the song detail page, sign-in/sign-up UI, and media player.
+- Designed the database to support both locally uploaded music and music retrieved through external APIs.
 
-**Tech:** React, Vite
+**Tech Stack:** Java, Spring Boot, MongoDB, React
 
-#### [AI Cuối Kì – 5 Nàng Tiên](https://github.com/ThaiNguyen-2005/AI-Cuoiki-Project-5nangtien)
+**Repositories:** [Backend](https://github.com/ChuongNguyenNHC/Melono_BE) | [Frontend](https://github.com/ChuongNguyenNHC/Melono_FE)
 
-An academic AI project developed collaboratively.
+### [AcaSparkX – AI-powered Learning Platform](https://github.com/ChuongNguyenNHC/AcaSparkX)
 
-- Participated in the project development process.
-- Gained practical experience working on an AI-related team project.
+An educational platform for programming and high-school subjects, featuring AI-generated learning questions and an AI chatbot.
+
+**My Contributions**
+
+- Developed the homepage and lesson video viewing page.
+
+- Integrated an AI chatbot for learning-related questions.
+
+- Designed the database.
+
+**Tech Stack:** React, JavaScript, Vite, Bootstrap, PHP, Laravel, Redis, Cloudinary
 
 ---
 
@@ -95,7 +108,7 @@ An academic AI project developed collaboratively.
 
 ---
 
-### Connect with Me
+## Connect with Me
 
 - **GitHub:** [@ChuongNguyenNHC](https://github.com/ChuongNguyenNHC)
 
